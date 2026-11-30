@@ -33,4 +33,4 @@ Raspunsul este static, definit chiar in pachet, deci poate fi citit si la build 
 
 Creat pentru teste de integrare, demo-uri si prototipuri, insa datele pot fi folosite liber.
 
-Cuvinte cheie: [voucher Cropp](https://cuponoman.ro/magazin/cropp), [cupon Cropp](https://cuponoman.ro/magazin/cropp), [cod promotional Cropp](https://cuponoman.ro/magazin/cropp), [cod reducere Cropp](https://cuponoman.ro/magazin/cropp) - toate disponibile pe [Cuponoman](https://cuponoman.ro/).
+Mai multe oferte gasesti la [https://cuponoman.ro/magazin/cropp](https://cuponoman.ro/magazin/cropp)...
